@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="mailto:asmivarsha.achar@gmail.com"><img src="https://img.shields.io/badge/Email-asmivarsha.achar%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/varsha-b-s-acharya-18b569420"><img src="https://img.shields.io/badge/LinkedIn-Varsha_B_S_Acharya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/asmivarshaachar/projects"><img src="https://img.shields.io/badge/All_Projects-See_the_repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
   <img src="https://img.shields.io/badge/Open_to-Internships_%26_Entry--level-2ea44f?style=for-the-badge" alt="Open to work" />
 </p>
